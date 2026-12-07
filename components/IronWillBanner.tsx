@@ -1,9 +1,10 @@
 /**
  * Referral banner for Iron Will Fitness Club (Mitch's coaching club).
- * Banner images and the join link are the embed snippets from the club's
- * partner page — the image is served by the club so creative stays current.
- * House rule from the partner page: always disclose the $35/mo referral
- * earnings next to the banner.
+ * Join link is Kolby's partner link from the club's partner page.
+ * Banner creative is self-hosted from public/ironwill/ (copied from the
+ * club's embed snippets 2026-12-07) because the club's mobile-banner
+ * endpoint 404s; the leaderboard and rectangle SVGs are self-contained.
+ * On small screens the 300x250 rectangle stands in for the mobile banner.
  */
 
 const JOIN_URL = "https://clubber.ironwillfitnessclub.com/join/KOLBY-3";
@@ -14,8 +15,7 @@ function Disclosure() {
   return (
     <p className="mt-3 text-xs text-zinc-500">
       My coach Mitch runs Iron Will Fitness Club. Join through this banner and
-      you get $20 off your first month — and I earn $35/mo for as long as you
-      stay.
+      you get $20 off your first month.
     </p>
   );
 }
@@ -36,7 +36,7 @@ export default function IronWillBanner({
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://clubber.ironwillfitnessclub.com/referral-banners/medium-rectangle"
+            src="/ironwill/medium-rectangle.svg"
             width={300}
             height={250}
             alt={ALT}
@@ -58,7 +58,7 @@ export default function IronWillBanner({
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="https://clubber.ironwillfitnessclub.com/referral-banners/leaderboard"
+          src="/ironwill/leaderboard.svg"
           width={728}
           height={90}
           alt={ALT}
@@ -66,9 +66,9 @@ export default function IronWillBanner({
         />
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="https://clubber.ironwillfitnessclub.com/referral-banners/mobile-banner"
-          width={320}
-          height={100}
+          src="/ironwill/medium-rectangle.svg"
+          width={300}
+          height={250}
           alt={ALT}
           className="max-w-full rounded-xl sm:hidden"
         />
