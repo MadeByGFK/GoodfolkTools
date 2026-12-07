@@ -13,6 +13,7 @@ import {
 } from "@/lib/tools";
 import type { ToolItem } from "@/lib/tools";
 import SearchBar from "@/components/SearchBar";
+import IronWillBanner from "@/components/IronWillBanner";
 
 const popularTools = [
   ...healthTools.filter((tool) =>
@@ -521,6 +522,8 @@ export default function Home() {
           description="Simple calculators for BMI, calories, water intake, protein, walking, macros, sleep, heart rate zones, and weight planning."
           tools={healthTools}
         />
+
+        <IronWillBanner variant="wide" />
 
         <footer className="mt-16 border-t border-slate-800 pt-8 text-sm text-zinc-500">
           © {new Date().getFullYear()}{" "}
