@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AffiliateBox from "@/components/AffiliateBox";
+import IronWillBanner from "@/components/IronWillBanner";
 
 type ToolPageProps = {
   line:
@@ -43,6 +44,10 @@ export default function ToolPage({
         {children}
 
         <AffiliateBox line={line} />
+
+        {line === "Goodfolk Health Utilities" && (
+          <IronWillBanner variant="rectangle" />
+        )}
 
         <footer className="mt-16 text-sm text-zinc-500">
   © {new Date().getFullYear()}{" "}
