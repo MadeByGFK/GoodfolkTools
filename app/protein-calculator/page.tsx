@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import ToolPage from "@/components/ToolPage";
 import RelatedTools from "@/components/RelatedTools";
+import IronWillBanner from "@/components/IronWillBanner";
 
 type Goal = "general" | "weightLoss" | "muscleGain" | "active";
 
@@ -101,7 +102,7 @@ export default function ProteinCalculatorPage() {
           </p>
         </section>
 
-        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6">
+        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6 min-h-[27rem]">
           <h2 className="text-2xl font-bold">Protein estimate</h2>
 
           {results ? (
@@ -137,6 +138,8 @@ export default function ProteinCalculatorPage() {
           )}
         </section>
       </div>
+
+      <IronWillBanner variant="rectangle" />
 
       <RelatedTools currentHref="/protein-calculator" category="health" />
     </ToolPage>

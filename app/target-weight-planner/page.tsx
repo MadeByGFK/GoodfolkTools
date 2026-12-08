@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import ToolPage from "@/components/ToolPage";
 import RelatedTools from "@/components/RelatedTools";
+import IronWillBanner from "@/components/IronWillBanner";
 
 export default function TargetWeightPlannerPage() {
   const [currentWeight, setCurrentWeight] = useState("250");
@@ -69,7 +70,7 @@ export default function TargetWeightPlannerPage() {
           </p>
         </section>
 
-        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6">
+        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6 min-h-[27rem]">
           <h2 className="text-2xl font-bold">Weight goal estimate</h2>
 
           {results ? (
@@ -109,6 +110,8 @@ export default function TargetWeightPlannerPage() {
           )}
         </section>
       </div>
+
+      <IronWillBanner variant="rectangle" />
 
       <RelatedTools currentHref="/target-weight-planner" category="health" />
     </ToolPage>

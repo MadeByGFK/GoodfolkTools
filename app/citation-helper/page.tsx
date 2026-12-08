@@ -210,7 +210,7 @@ export default function CitationHelperPage() {
           </p>
         </section>
 
-        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6">
+        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6 min-h-[27rem]">
           <h2 className="text-2xl font-bold">Citation draft</h2>
 
           <div className="mt-6 rounded-xl border border-slate-800 bg-slate-950 p-4 text-sm leading-7 text-zinc-200">

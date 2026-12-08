@@ -140,7 +140,7 @@ export default function ImageAspectRatioCalculatorPage() {
           </div>
         </section>
 
-        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6">
+        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6 min-h-[27rem]">
           <h2 className="text-2xl font-bold">Aspect ratio results</h2>
 
           {results ? (
