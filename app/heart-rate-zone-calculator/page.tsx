@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import ToolPage from "@/components/ToolPage";
 import RelatedTools from "@/components/RelatedTools";
+import IronWillBanner from "@/components/IronWillBanner";
 
 const zones = [
   { name: "Zone 1", label: "Very light", low: 50, high: 60 },
@@ -95,7 +96,7 @@ export default function HeartRateZoneCalculatorPage() {
           </p>
         </section>
 
-        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6">
+        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6 min-h-[27rem]">
           <h2 className="text-2xl font-bold">Heart rate zones</h2>
 
           {results ? (
@@ -142,6 +143,8 @@ export default function HeartRateZoneCalculatorPage() {
           )}
         </section>
       </div>
+
+      <IronWillBanner variant="rectangle" />
 
       <RelatedTools
         currentHref="/heart-rate-zone-calculator"

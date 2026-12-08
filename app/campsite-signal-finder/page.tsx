@@ -112,7 +112,7 @@ export default function CampsiteSignalFinderPage() {
           </p>
         </section>
 
-        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6">
+        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6 min-h-[27rem]">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-amber-300">
             Georgia MVP Snapshot
           </p>

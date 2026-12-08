@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import ToolPage from "@/components/ToolPage";
 import RelatedTools from "@/components/RelatedTools";
+import IronWillBanner from "@/components/IronWillBanner";
 type Sex = "male" | "female";
 
 export default function BodyFatEstimateCalculatorPage() {
@@ -148,7 +149,7 @@ export default function BodyFatEstimateCalculatorPage() {
           </p>
         </section>
 
-        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6">
+        <section className="rounded-2xl border border-amber-300/30 bg-slate-900 p-6 min-h-[27rem]">
           <h2 className="text-2xl font-bold">Body fat estimate</h2>
 
           {results ? (
@@ -180,6 +181,8 @@ export default function BodyFatEstimateCalculatorPage() {
           )}
         </section>
       </div>
+
+      <IronWillBanner variant="rectangle" />
 
       <RelatedTools
         currentHref="/body-fat-estimate-calculator"
