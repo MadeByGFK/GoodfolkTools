@@ -7,6 +7,7 @@ type CategoryPageProps = {
   description: string;
   intro?: string;
   tools: ToolItem[];
+  children?: React.ReactNode;
 };
 
 export default function CategoryPage({
@@ -14,6 +15,7 @@ export default function CategoryPage({
   description,
   tools,
   intro,
+  children,
 }: CategoryPageProps) {
   return (
     <main className="min-h-screen bg-slate-950 text-white">
@@ -49,6 +51,8 @@ export default function CategoryPage({
             <ToolCard key={tool.href} tool={tool} />
           ))}
         </section>
+
+        {children}
       </div>
     </main>
   );

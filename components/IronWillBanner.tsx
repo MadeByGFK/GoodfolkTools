@@ -13,7 +13,7 @@ const ALT =
 
 function Disclosure() {
   return (
-    <p className="mt-3 text-xs text-zinc-500">
+    <p className="mt-3 text-sm text-zinc-400">
       My coach Mitch runs Iron Will Fitness Club. Join through this banner and
       you get $20 off your first month.
     </p>

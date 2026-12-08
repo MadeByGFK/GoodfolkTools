@@ -1,4 +1,5 @@
 import CategoryPage from "@/components/CategoryPage";
+import IronWillBanner from "@/components/IronWillBanner";
 import { categories, healthTools } from "@/lib/tools";
 
 const category = categories.find((item) => item.slug === "health");
@@ -13,6 +14,8 @@ export default function HealthUtilitiesPage() {
       }
     intro={category?.intro}
     tools={healthTools}
-   />
+   >
+    <IronWillBanner variant="wide" />
+   </CategoryPage>
   );
 }
