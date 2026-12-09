@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 
 import ToolPage from "@/components/ToolPage";
 import RelatedTools from "@/components/RelatedTools";
+import Link from "next/link";
 
 export default function WordCharacterCounter() {
   const [text, setText] = useState("");
@@ -103,6 +104,30 @@ export default function WordCharacterCounter() {
         Handy for assignments, emails, social posts, meta descriptions, form limits,
         and tiny writing goblin math.
       </p>
+      <section className="mt-10 rounded-2xl border border-slate-800 bg-slate-900 p-6">
+        <h2 className="text-xl font-bold text-white">
+          How the counts work
+        </h2>
+        <div className="mt-4 space-y-3 leading-7 text-zinc-300">
+          <p>
+            Words are counted by splitting your text on spaces and line
+            breaks. Characters counts every character you paste, including
+            spaces; Characters No Spaces removes all whitespace first, which
+            is the number most form and meta-description limits care about.
+          </p>
+          <p>
+            Sentences split on periods, exclamation marks, and question
+            marks, paragraphs split on line breaks, and reading time assumes
+            about 225 words per minute. Writing to an assignment length
+            instead? The{" "}
+            <Link href="/essay-word-counter" className="font-semibold text-amber-300 hover:text-amber-200">
+              Essay Word Counter
+            </Link>{" "}
+            tracks progress toward a target word count.
+          </p>
+        </div>
+      </section>
+
       <RelatedTools currentHref="/word-character-counter" category="office" />
     </ToolPage>
   );

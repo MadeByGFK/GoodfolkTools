@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Hourly Rate Calculator",
-  "Calculate an hourly rate from salary goals, billable hours, expenses, taxes, and desired profit."
+  "Calculate an hourly rate from salary goals, billable hours, expenses, taxes, and desired profit.",
+  "/hourly-rate-calculator"
 );
 
 export default function ToolLayout({

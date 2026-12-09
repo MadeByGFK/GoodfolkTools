@@ -1,9 +1,13 @@
 export function createToolMetadata(
   title: string,
-  description: string
+  description: string,
+  path?: string
 ) {
   return {
-    title: `${title} | Goodfolk Toolbox`,
+    // Root layout template appends "| Goodfolk Toolbox"; do not add it here
+    // or titles render with the suffix duplicated.
+    title,
     description,
+    ...(path ? { alternates: { canonical: path } } : {}),
   };
 }

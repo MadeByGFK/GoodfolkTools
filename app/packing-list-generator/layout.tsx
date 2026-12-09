@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Packing List Generator",
-  "Generate a simple packing list based on trip length, weather, destination type, and travel style."
+  "Generate a simple packing list based on trip length, weather, destination type, and travel style.",
+  "/packing-list-generator"
 );
 
 export default function ToolLayout({

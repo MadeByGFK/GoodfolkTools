@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import ToolPage from "@/components/ToolPage";
 import RelatedTools from "@/components/RelatedTools";
+import Link from "next/link";
 
 export default function MarkupCalculatorPage() {
   const [cost, setCost] = useState("50");
@@ -115,6 +116,27 @@ export default function MarkupCalculatorPage() {
           )}
         </section>
       </div>
+
+      <section className="mt-10 rounded-2xl border border-slate-800 bg-slate-900 p-6">
+        <h2 className="text-xl font-bold text-white">
+          Markup is not margin
+        </h2>
+        <div className="mt-4 space-y-3 leading-7 text-zinc-300">
+          <p>
+            Markup is added to cost; margin is taken from the selling price.
+            A $100 item sold for $150 carries a 50% markup but only a 33.33%
+            margin. To work from revenue and cost instead, use the{" "}
+            <Link href="/profit-margin-calculator" className="font-semibold text-amber-300 hover:text-amber-200">
+              Profit Margin Calculator
+            </Link>
+            , or read the{" "}
+            <Link href="/blog/how-to-calculate-profit-margin-and-markup" className="font-semibold text-amber-300 hover:text-amber-200">
+              profit margin and markup guide
+            </Link>{" "}
+            for both formulas side by side.
+          </p>
+        </div>
+      </section>
 
       <RelatedTools currentHref="/markup-calculator" category="business" />
     </ToolPage>

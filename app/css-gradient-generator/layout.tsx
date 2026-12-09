@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "CSS Gradient Generator",
-  "Create linear CSS gradients, preview them, and copy ready-to-use CSS."
+  "Create linear CSS gradients, preview them, and copy ready-to-use CSS.",
+  "/css-gradient-generator"
 );
 
 export default function ToolLayout({

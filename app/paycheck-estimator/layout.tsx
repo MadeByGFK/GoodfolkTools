@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Paycheck Estimator",
-  "Estimate take-home pay after taxes, retirement contributions, benefits, and other deductions."
+  "Estimate take-home pay after taxes, retirement contributions, benefits, and other deductions.",
+  "/paycheck-estimator"
 );
 
 export default function ToolLayout({

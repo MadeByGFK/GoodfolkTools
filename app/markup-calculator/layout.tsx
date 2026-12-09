@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Markup Calculator",
-  "Calculate selling price, markup amount, margin, and profit from cost and markup percentage."
+  "Calculate selling price, markup amount, margin, and profit from cost and markup percentage.",
+  "/markup-calculator"
 );
 
 export default function ToolLayout({

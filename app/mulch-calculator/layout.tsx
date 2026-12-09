@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Mulch Calculator",
-  "Estimate mulch volume in cubic feet, cubic yards, and bags based on bed size and depth."
+  "Estimate mulch volume in cubic feet, cubic yards, and bags based on bed size and depth.",
+  "/mulch-calculator"
 );
 
 export default function ToolLayout({

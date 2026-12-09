@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Spacing Scale Generator",
-  "Generate consistent spacing scales in pixels and rems for UI layouts and design systems."
+  "Generate consistent spacing scales in pixels and rems for UI layouts and design systems.",
+  "/spacing-scale-generator"
 );
 
 export default function ToolLayout({

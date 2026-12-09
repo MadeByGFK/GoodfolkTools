@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Travel Day Cost Calculator",
-  "Estimate the cost of a single travel day from meals, transit, activities, snacks, and buffer."
+  "Estimate the cost of a single travel day from meals, transit, activities, snacks, and buffer.",
+  "/travel-day-cost-calculator"
 );
 
 export default function ToolLayout({

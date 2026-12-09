@@ -14,6 +14,11 @@ import {
 import type { ToolItem } from "@/lib/tools";
 import SearchBar from "@/components/SearchBar";
 import IronWillBanner from "@/components/IronWillBanner";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const popularTools = [
   ...healthTools.filter((tool) =>

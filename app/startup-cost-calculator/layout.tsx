@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Startup Cost Calculator",
-  "Estimate startup costs from legal setup, equipment, software, inventory, marketing, and operating runway."
+  "Estimate startup costs from legal setup, equipment, software, inventory, marketing, and operating runway.",
+  "/startup-cost-calculator"
 );
 
 export default function ToolLayout({

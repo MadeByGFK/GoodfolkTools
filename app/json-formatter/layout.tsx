@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "JSON Formatter",
-  "Format, validate, and minify JSON with copy-ready output."
+  "Format, validate, and minify JSON with copy-ready output.",
+  "/json-formatter"
 );
 
 export default function ToolLayout({

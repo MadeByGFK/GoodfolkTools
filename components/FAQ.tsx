@@ -12,8 +12,22 @@ export default function FAQ({ items }: FAQProps) {
     return null;
   }
 
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  };
+
   return (
     <section className="mt-10 rounded-2xl border border-slate-800 bg-slate-900 p-6">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
       <h2 className="text-2xl font-bold text-white">
         Frequently Asked Questions
       </h2>

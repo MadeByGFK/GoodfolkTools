@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Citation Helper",
-  "Format simple MLA and APA-style citations for websites, books, articles, and videos."
+  "Format simple MLA and APA-style citations for websites, books, articles, and videos.",
+  "/citation-helper"
 );
 
 export default function ToolLayout({

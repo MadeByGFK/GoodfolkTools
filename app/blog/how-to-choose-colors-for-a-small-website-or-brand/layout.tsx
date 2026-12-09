@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "How to Choose Colors for a Small Website or Brand",
   description:
     "Learn a simple way to choose brand or website colors using a base color, contrast, palette balance, and reusable CSS values.",
+  alternates: { canonical: "/blog/how-to-choose-colors-for-a-small-website-or-brand" },
 };
 
 export default function BlogPostLayout({

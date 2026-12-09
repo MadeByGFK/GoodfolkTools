@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Text Case Converter",
   description:
     "Convert text into uppercase, lowercase, title case, sentence case, kebab-case, snake_case, or camelCase.",
+  alternates: { canonical: "/text-case-converter" },
 };
 
 export default function TextCaseConverterLayout({

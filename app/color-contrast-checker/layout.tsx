@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Color Contrast Checker",
-  "Check contrast between text and background colors and see basic WCAG-style pass/fail guidance."
+  "Check contrast between text and background colors and see basic WCAG-style pass/fail guidance.",
+  "/color-contrast-checker"
 );
 
 export default function ToolLayout({

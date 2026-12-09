@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Wallpaper Calculator",
-  "Estimate wallpaper rolls needed based on wall size, roll coverage, pattern waste, and cost."
+  "Estimate wallpaper rolls needed based on wall size, roll coverage, pattern waste, and cost.",
+  "/wallpaper-calculator"
 );
 
 export default function ToolLayout({

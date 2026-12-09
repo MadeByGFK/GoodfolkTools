@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Currency Conversion Notes",
-  "Convert common travel amounts using a manual exchange rate for quick budgeting abroad."
+  "Convert common travel amounts using a manual exchange rate for quick budgeting abroad.",
+  "/currency-conversion-notes"
 );
 
 export default function ToolLayout({

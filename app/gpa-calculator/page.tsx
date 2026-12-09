@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import ToolPage from "@/components/ToolPage";
 import RelatedTools from "@/components/RelatedTools";
+import FAQ from "@/components/FAQ";
 
 type Course = {
   id: number;
@@ -252,6 +253,21 @@ export default function GpaCalculatorPage() {
           Read the College GPA Guide
         </Link>
       </section>
+
+      <FAQ
+        items={[
+          {
+            question: "How is GPA calculated?",
+            answer:
+              "Multiply each course's grade points by its credit hours to get quality points, add the quality points across courses, then divide by total credit hours. Three 3-credit courses graded A, B, and A give 12 + 9 + 12 = 33 quality points over 9 credits, a 3.67 GPA.",
+          },
+          {
+            question: "What scale does this GPA calculator use?",
+            answer:
+              "A standard unweighted 4.0 scale with whole-letter grades: A = 4.0, B = 3.0, C = 2.0, D = 1.0, F = 0.0. Plus/minus grades and weighted honors or AP scales are not included, so check your school's scale if it differs.",
+          },
+        ]}
+      />
 
       <RelatedTools currentHref="/gpa-calculator" category="student" />
     </ToolPage>

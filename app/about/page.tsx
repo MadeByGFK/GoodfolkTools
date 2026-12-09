@@ -4,6 +4,7 @@ export const metadata = {
   title: "About",
   description:
     "Learn about Goodfolk Tools, a free collection of practical browser-based utilities by Goodfolk Digital.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "HTML Entity Encoder / Decoder",
-  "Encode HTML special characters into entities and decode entities back to readable text."
+  "Encode HTML special characters into entities and decode entities back to readable text.",
+  "/html-entity-encoder-decoder"
 );
 
 export default function ToolLayout({

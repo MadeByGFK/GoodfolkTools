@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Flooring Calculator",
-  "Estimate flooring square footage, waste allowance, boxes needed, and material cost."
+  "Estimate flooring square footage, waste allowance, boxes needed, and material cost.",
+  "/flooring-calculator"
 );
 
 export default function ToolLayout({

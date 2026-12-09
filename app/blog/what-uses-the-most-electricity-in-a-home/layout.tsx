@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "What Uses The Most Electricity In A Home?",
   description:
     "Learn which appliances and systems usually use the most electricity at home and how to estimate their monthly cost.",
+  alternates: { canonical: "/blog/what-uses-the-most-electricity-in-a-home" },
 };
 
 export default function HomeElectricityBlogLayout({

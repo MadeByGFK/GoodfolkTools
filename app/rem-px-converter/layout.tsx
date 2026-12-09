@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "REM/PX Converter",
-  "Convert pixels to rems and rems to pixels using a custom base font size."
+  "Convert pixels to rems and rems to pixels using a custom base font size.",
+  "/rem-px-converter"
 );
 
 export default function ToolLayout({

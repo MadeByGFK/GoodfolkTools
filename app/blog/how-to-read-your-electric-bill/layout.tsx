@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "How To Read Your Electric Bill",
   description:
     "Learn how to read electric bill charges, find your kWh usage and rate, and understand fees, billing periods, and meter details.",
+  alternates: { canonical: "/blog/how-to-read-your-electric-bill" },
 };
 
 export default function ReadElectricBillBlogLayout({

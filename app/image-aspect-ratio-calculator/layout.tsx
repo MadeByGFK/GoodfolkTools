@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Image Aspect Ratio Calculator",
-  "Calculate missing image dimensions, aspect ratios, and scaled sizes for UI layouts and media."
+  "Calculate missing image dimensions, aspect ratios, and scaled sizes for UI layouts and media.",
+  "/image-aspect-ratio-calculator"
 );
 
 export default function ToolLayout({

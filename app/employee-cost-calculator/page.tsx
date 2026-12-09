@@ -3,6 +3,8 @@
 import { useMemo, useState } from "react";
 import ToolPage from "@/components/ToolPage";
 import RelatedTools from "@/components/RelatedTools";
+import FAQ from "@/components/FAQ";
+import Link from "next/link";
 
 export default function EmployeeCostCalculatorPage() {
   const [salary, setSalary] = useState("65000");
@@ -184,6 +186,52 @@ export default function EmployeeCostCalculatorPage() {
           )}
         </section>
       </div>
+
+      <section className="mt-10 rounded-2xl border border-slate-800 bg-slate-900 p-6">
+        <h2 className="text-xl font-bold text-white">
+          Worked example: burden rate on a $65,000 salary
+        </h2>
+        <div className="mt-4 space-y-3 leading-7 text-zinc-300">
+          <p>
+            The burden rate is everything an employee costs beyond salary,
+            expressed as a percentage of that salary. Using this
+            calculator&apos;s defaults — $65,000 salary, 7.65% payroll taxes
+            ($4,972.50), $9,000 benefits, $2,000 equipment, $1,200 software,
+            and 15% overhead ($9,750) — the extra cost is $26,922.50 a year.
+          </p>
+          <p>
+            That is a <strong className="text-white">41.4% burden rate</strong>:
+            total annual cost $91,922.50, about $7,660.21 a month or
+            $44.19 an hour, a cost multiplier of 1.41x salary. Lower the
+            benefits or overhead inputs and the burden rate falls with them;
+            the multiplier row in the results shows the same figure as a
+            multiple instead of a percentage.
+          </p>
+          <p>
+            Billing clients for that employee&apos;s time? Run the charge
+            through the{" "}
+            <Link href="/invoice-total-calculator" className="font-semibold text-amber-300 hover:text-amber-200">
+              Invoice Total Calculator
+            </Link>{" "}
+            to add discount, tax, and fees before you send it.
+          </p>
+        </div>
+      </section>
+
+      <FAQ
+        items={[
+          {
+            question: "What is an employee burden rate?",
+            answer:
+              "The burden rate is the cost beyond salary — payroll taxes, benefits, equipment, software, and overhead — divided by salary. On a $65,000 salary with this calculator's defaults, the extra $26,922.50 is a 41.4% burden rate, for a total cost of $91,922.50 a year.",
+          },
+          {
+            question: "How much does a $65,000 employee really cost?",
+            answer:
+              "With 7.65% payroll taxes, $9,000 in benefits, $2,000 equipment, $1,200 software, and 15% overhead, about $91,922.50 a year — roughly $7,660.21 a month, $44.19 an hour, or 1.41x the salary.",
+          },
+        ]}
+      />
 
       <RelatedTools currentHref="/employee-cost-calculator" category="business" />
     </ToolPage>

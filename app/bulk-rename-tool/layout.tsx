@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Bulk Rename Tool",
   description:
     "Rename multiple files with prefixes, suffixes, replacement text, or numbered names and download renamed copies as a ZIP.",
+  alternates: { canonical: "/bulk-rename-tool" },
 };
 
 export default function BulkRenameToolLayout({

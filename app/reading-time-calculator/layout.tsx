@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Reading Time Calculator",
-  "Estimate how long a reading assignment will take based on word count, pages, and reading speed."
+  "Estimate how long a reading assignment will take based on word count, pages, and reading speed.",
+  "/reading-time-calculator"
 );
 
 export default function ToolLayout({

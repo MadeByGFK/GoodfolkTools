@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Attraction Time Planner",
-  "Estimate how many attractions fit into a travel day using visit time, transit time, meals, and buffer."
+  "Estimate how many attractions fit into a travel day using visit time, transit time, meals, and buffer.",
+  "/attraction-time-planner"
 );
 
 export default function ToolLayout({

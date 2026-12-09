@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Water Intake Calculator",
-  "Estimate daily water intake based on weight, activity, weather, and caffeine or alcohol intake."
+  "Estimate daily water intake based on weight, activity, weather, and caffeine or alcohol intake.",
+  "/water-intake-calculator"
 );
 
 export default function ToolLayout({

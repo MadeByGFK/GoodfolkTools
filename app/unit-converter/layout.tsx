@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Unit Converter",
   description:
     "Convert common length, weight, temperature, and volume units for free in your browser.",
+  alternates: { canonical: "/unit-converter" },
 };
 
 export default function UnitConverterLayout({

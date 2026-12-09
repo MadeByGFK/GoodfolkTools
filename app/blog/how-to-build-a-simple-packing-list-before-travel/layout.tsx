@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "How to Build a Simple Packing List Before Travel",
+  title: "How to Make a Travel Checklist (Copyable Packing Checklist)",
   description:
-    "Learn how to build a practical packing list based on trip length, weather, destination type, laundry access, and travel style.",
+    "How to make a travel checklist that actually gets used: copy the free packing checklist, then adjust it for trip length, weather, laundry access, and travel style.",
+  alternates: { canonical: "/blog/how-to-build-a-simple-packing-list-before-travel" },
 };
 
 export default function BlogPostLayout({
