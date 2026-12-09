@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Protein Calculator",
-  "Estimate daily protein needs based on body weight, goal, and activity level."
+  "Estimate daily protein needs based on body weight, goal, and activity level.",
+  "/protein-calculator"
 );
 
 export default function ToolLayout({

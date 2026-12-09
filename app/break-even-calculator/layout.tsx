@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Break-Even Calculator",
-  "Calculate how many units or sales you need to cover fixed and variable costs."
+  "Calculate how many units or sales you need to cover fixed and variable costs.",
+  "/break-even-calculator"
 );
 
 export default function ToolLayout({

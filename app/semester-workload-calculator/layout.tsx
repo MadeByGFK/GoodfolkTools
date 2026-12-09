@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Semester Workload Calculator",
-  "Estimate weekly school workload based on credit hours, study time, assignments, and outside commitments."
+  "Estimate weekly school workload based on credit hours, study time, assignments, and outside commitments.",
+  "/semester-workload-calculator"
 );
 
 export default function ToolLayout({

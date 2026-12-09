@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Savings Goal Calculator",
-  "Estimate how long it will take to reach a savings goal based on your starting balance and monthly contributions."
+  "Estimate how long it will take to reach a savings goal based on your starting balance and monthly contributions.",
+  "/savings-goal-calculator"
 );
 
 export default function ToolLayout({

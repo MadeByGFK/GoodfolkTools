@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Camp Weather Comfort Calculator",
   description:
     "Estimate camping comfort based on daytime temperature, overnight lows, rain chance, wind, and humidity.",
+  alternates: { canonical: "/camp-weather-comfort" },
 };
 
 export default function CampWeatherComfortLayout({

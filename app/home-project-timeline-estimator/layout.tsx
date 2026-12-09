@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Home Project Timeline Estimator",
-  "Estimate a rough project timeline based on project type, complexity, DIY level, and buffer time."
+  "Estimate a rough project timeline based on project type, complexity, DIY level, and buffer time.",
+  "/home-project-timeline-estimator"
 );
 
 export default function ToolLayout({

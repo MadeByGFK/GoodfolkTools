@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Color Palette Generator",
-  "Generate color palettes from a base color, lock favorite colors, and copy HEX values or CSS variables."
+  "Generate color palettes from a base color, lock favorite colors, and copy HEX values or CSS variables.",
+  "/color-palette-generator"
 );
 
 export default function ToolLayout({

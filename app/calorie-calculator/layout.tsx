@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Calorie Calculator",
-  "Estimate daily calories for maintenance, weight loss, or weight gain based on body stats and activity level."
+  "Estimate daily calories for maintenance, weight loss, or weight gain based on body stats and activity level.",
+  "/calorie-calculator"
 );
 
 export default function ToolLayout({

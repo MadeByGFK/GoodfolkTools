@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Study Timer",
-  "Plan focused study sessions with breaks using a simple Pomodoro-style timer setup."
+  "Plan focused study sessions with breaks using a simple Pomodoro-style timer setup.",
+  "/study-timer"
 );
 
 export default function ToolLayout({

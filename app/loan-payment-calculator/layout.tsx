@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Loan Payment Calculator",
-  "Estimate monthly loan payments, total interest, and total repayment based on loan amount, APR, and term."
+  "Estimate monthly loan payments, total interest, and total repayment based on loan amount, APR, and term.",
+  "/loan-payment-calculator"
 );
 
 export default function ToolLayout({

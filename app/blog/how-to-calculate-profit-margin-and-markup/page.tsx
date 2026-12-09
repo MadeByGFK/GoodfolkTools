@@ -51,6 +51,12 @@ export default function BlogPostPage() {
             >
               Open Profit Margin Calculator
             </Link>
+            <Link
+              href="/markup-calculator"
+              className="ml-3 mt-5 inline-block rounded-xl border border-amber-300/50 px-5 py-3 font-semibold text-amber-300 transition hover:bg-amber-300/10"
+            >
+              Open Markup Calculator
+            </Link>
           </div>
 
           <div className="rounded-2xl border border-slate-800 bg-slate-900 p-6 text-sm leading-7 text-zinc-300">

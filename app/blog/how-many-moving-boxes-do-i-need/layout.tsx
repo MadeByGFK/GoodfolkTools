@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "How Many Moving Boxes Do I Need?",
   description:
     "Estimate how many moving boxes you need based on home size, room count, and belongings before your next move.",
+  alternates: { canonical: "/blog/how-many-moving-boxes-do-i-need" },
 };
 
 export default function MovingBoxesBlogLayout({

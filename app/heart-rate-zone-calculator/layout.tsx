@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Heart Rate Zone Calculator",
-  "Estimate training heart rate zones from age and resting heart rate."
+  "Estimate training heart rate zones from age and resting heart rate.",
+  "/heart-rate-zone-calculator"
 );
 
 export default function ToolLayout({

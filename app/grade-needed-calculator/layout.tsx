@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Grade Needed Calculator",
-  "Calculate the grade you need on a final exam or remaining assignment to reach your target course grade."
+  "Calculate the grade you need on a final exam or remaining assignment to reach your target course grade.",
+  "/grade-needed-calculator"
 );
 
 export default function ToolLayout({

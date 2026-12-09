@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Road Trip Gas Calculator",
-  "Estimate road trip fuel cost from distance, MPG, gas price, and one-way or round-trip travel."
+  "Estimate road trip fuel cost from distance, MPG, gas price, and one-way or round-trip travel.",
+  "/road-trip-gas-calculator"
 );
 
 export default function ToolLayout({

@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Tent Footprint Calculator",
   description:
     "Calculate a recommended tent footprint or groundsheet size based on your tent floor dimensions and edge inset.",
+  alternates: { canonical: "/tent-footprint-calculator" },
 };
 
 export default function TentFootprintCalculatorLayout({

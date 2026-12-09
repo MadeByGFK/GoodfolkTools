@@ -4,6 +4,7 @@ export const metadata = {
   title: "Privacy",
   description:
     "Learn how Goodfolk Tools handles browser-based utilities, file processing, analytics, and privacy.",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPage() {

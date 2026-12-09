@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Regex Tester",
-  "Test regular expressions against sample text and review matches, groups, and flags."
+  "Test regular expressions against sample text and review matches, groups, and flags.",
+  "/regex-tester"
 );
 
 export default function ToolLayout({

@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Sales Tax Calculator",
-  "Calculate sales tax, pre-tax price, final total, and tax amount from a tax rate."
+  "Calculate sales tax, pre-tax price, final total, and tax amount from a tax rate.",
+  "/sales-tax-calculator"
 );
 
 export default function ToolLayout({

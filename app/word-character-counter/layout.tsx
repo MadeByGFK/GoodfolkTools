@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Word & Character Counter",
+  title: "Word Counter — Count Words & Characters",
   description:
-    "Count words, characters, sentences, paragraphs, and estimated reading time for pasted text.",
+    "Free word count tool: paste text to count words, characters with and without spaces, sentences, paragraphs, and estimated reading time instantly.",
+  alternates: { canonical: "/word-character-counter" },
 };
 
 export default function WordCharacterCounterLayout({

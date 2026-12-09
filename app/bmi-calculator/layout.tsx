@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "BMI Calculator",
-  "Calculate body mass index from height and weight and see the standard BMI category."
+  "Calculate body mass index from height and weight and see the standard BMI category.",
+  "/bmi-calculator"
 );
 
 export default function ToolLayout({

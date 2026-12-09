@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Employee Cost Calculator",
-  "Estimate the total cost of an employee including salary, payroll taxes, benefits, equipment, and overhead."
+  "Estimate the total cost of an employee including salary, payroll taxes, benefits, equipment, and overhead.",
+  "/employee-cost-calculator"
 );
 
 export default function ToolLayout({

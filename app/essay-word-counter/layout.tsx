@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Essay Word Counter",
-  "Count words, characters, sentences, paragraphs, reading time, and progress toward an essay word target."
+  "Count words, characters, sentences, paragraphs, reading time, and progress toward an essay word target.",
+  "/essay-word-counter"
 );
 
 export default function ToolLayout({

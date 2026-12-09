@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Travel Utilities",
   description:
     "Free travel tools for trip budgets, packing, hotels, gas, layovers, attractions, and travel planning.",
+  alternates: { canonical: "/travel" },
 };
 
 export default function TravelUtilitiesLayout({

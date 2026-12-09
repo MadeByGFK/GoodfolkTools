@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
-  "College GPA Calculator",
-  "Calculate your college GPA from course grades and credit hours using a standard 4.0 scale."
+  "GPA Calculator",
+  "Free GPA calculator for college: enter course grades and credit hours to calculate your GPA on a standard 4.0 scale, with quality points shown.",
+  "/gpa-calculator"
 );
 
 export default function ToolLayout({

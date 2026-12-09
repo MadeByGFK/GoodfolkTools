@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import ToolPage from "@/components/ToolPage";
 import RelatedTools from "@/components/RelatedTools";
+import Link from "next/link";
 
 import FAQ from "@/components/FAQ";
 
@@ -103,6 +104,18 @@ export default function ProfitMarginCalculatorPage() {
           )}
         </section>
       </div>
+
+      <p className="mt-8 leading-7 text-zinc-300">
+        Setting a price from cost instead? The{" "}
+        <Link href="/markup-calculator" className="font-semibold text-amber-300 hover:text-amber-200">
+          Markup Calculator
+        </Link>{" "}
+        works from cost plus a markup percentage, and the{" "}
+        <Link href="/blog/how-to-calculate-profit-margin-and-markup" className="font-semibold text-amber-300 hover:text-amber-200">
+          margin and markup guide
+        </Link>{" "}
+        explains why the two percentages differ.
+      </p>
 
       <RelatedTools currentHref="/profit-margin-calculator" category="business" />
       <FAQ

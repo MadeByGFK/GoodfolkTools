@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Camp Pack Weight Planner",
   description:
     "Add camping gear items and calculate your estimated total pack weight in pounds.",
+  alternates: { canonical: "/camp-pack-weight-planner" },
 };
 
 export default function CampPackWeightPlannerLayout({

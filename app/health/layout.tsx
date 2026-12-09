@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Health Utilities",
   description:
     "Free health tools for BMI, calories, water intake, protein, walking, macros, sleep, heart rate zones, and weight planning.",
+  alternates: { canonical: "/health" },
 };
 
 export default function HealthUtilitiesLayout({

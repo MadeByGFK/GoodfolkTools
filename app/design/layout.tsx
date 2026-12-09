@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Design Utilities",
   description:
     "Free design tools for colors, contrast, gradients, shadows, spacing, typography, and UI layout.",
+  alternates: { canonical: "/design" },
 };
 
 export default function DesignUtilitiesLayout({

@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Support Goodfolk Tools",
   description:
     "Support Goodfolk Tools and help keep the free browser-based toolbox growing.",
+  alternates: { canonical: "/support" },
 };
 
 export default function SupportLayout({

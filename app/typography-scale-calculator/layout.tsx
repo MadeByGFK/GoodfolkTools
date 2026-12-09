@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Typography Scale Calculator",
-  "Generate a type scale from a base font size and ratio, with pixel and rem values."
+  "Generate a type scale from a base font size and ratio, with pixel and rem values.",
+  "/typography-scale-calculator"
 );
 
 export default function ToolLayout({

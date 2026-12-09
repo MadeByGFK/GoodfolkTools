@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Tip & Split Bill Calculator",
-  "Calculate tip, total bill, and per-person cost when splitting a check."
+  "Calculate tip, total bill, and per-person cost when splitting a check.",
+  "/tip-split-bill-calculator"
 );
 
 export default function ToolLayout({

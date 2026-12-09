@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Freelancer Rate Calculator",
-  "Estimate freelance hourly, daily, and project rates from income goals, expenses, taxes, and billable time."
+  "Estimate freelance hourly, daily, and project rates from income goals, expenses, taxes, and billable time.",
+  "/freelancer-rate-calculator"
 );
 
 export default function ToolLayout({

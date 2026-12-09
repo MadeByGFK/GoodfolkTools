@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "How Much Does Electricity Cost Per Month?",
   description:
     "Learn what affects your electric bill, how electricity costs are calculated, and how to estimate monthly energy expenses.",
+  alternates: { canonical: "/blog/how-much-does-electricity-cost-per-month" },
 };
 
 export default function ElectricityCostBlogLayout({

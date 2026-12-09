@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Camp Checklist Generator",
   description:
     "Generate a camping checklist based on trip nights, camping style, weather, cooking, hiking, and pets.",
+  alternates: { canonical: "/camp-checklist-generator" },
 };
 
 export default function CampChecklistGeneratorLayout({

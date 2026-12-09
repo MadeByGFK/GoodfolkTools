@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import ToolPage from "@/components/ToolPage";
 import RelatedTools from "@/components/RelatedTools";
+import FAQ from "@/components/FAQ";
 
 type PackingStyle = "light" | "average" | "heavy";
 
@@ -205,6 +206,53 @@ export default function MovingBoxCalculator() {
             <li>The kitchen adds extra small and medium boxes for dishes and pantry goods.</li>
             <li>Living areas add boxes for decor, electronics, and shared items.</li>
           </ul>
+
+          <div className="mt-5 overflow-x-auto">
+            <table className="w-full text-left text-sm">
+              <thead>
+                <tr className="border-b border-slate-700 text-zinc-400">
+                  <th className="py-2 pr-4 font-semibold">Home size</th>
+                  <th className="py-2 pr-4 font-semibold">Small</th>
+                  <th className="py-2 pr-4 font-semibold">Medium</th>
+                  <th className="py-2 pr-4 font-semibold">Large</th>
+                  <th className="py-2 pr-4 font-semibold">Wardrobe</th>
+                  <th className="py-2 font-semibold">Total</th>
+                </tr>
+              </thead>
+              <tbody className="text-zinc-300">
+                <tr className="border-b border-slate-800">
+                  <td className="py-2 pr-4">1 bedroom, 1 bathroom, 1 living room, kitchen</td>
+                  <td className="py-2 pr-4">14</td>
+                  <td className="py-2 pr-4">13</td>
+                  <td className="py-2 pr-4">5</td>
+                  <td className="py-2 pr-4">2</td>
+                  <td className="py-2 font-semibold text-white">34 boxes</td>
+                </tr>
+                <tr className="border-b border-slate-800">
+                  <td className="py-2 pr-4">2 bedrooms, 2 bathrooms, 1 living room, kitchen</td>
+                  <td className="py-2 pr-4">20</td>
+                  <td className="py-2 pr-4">19</td>
+                  <td className="py-2 pr-4">7</td>
+                  <td className="py-2 pr-4">3</td>
+                  <td className="py-2 font-semibold text-white">49 boxes</td>
+                </tr>
+                <tr>
+                  <td className="py-2 pr-4">4 bedrooms, 3 bathrooms, 2 living rooms, kitchen + garage/storage</td>
+                  <td className="py-2 pr-4">36</td>
+                  <td className="py-2 pr-4">39</td>
+                  <td className="py-2 pr-4">17</td>
+                  <td className="py-2 pr-4">6</td>
+                  <td className="py-2 font-semibold text-white">98 boxes</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            All three examples use the average packing style. The same
+            two-bedroom home set to heavy packing rises from 49 to 62 boxes,
+            which is why the packing-style choice matters as much as the room
+            count.
+          </p>
           <p>
             Your actual total can be lower after decluttering or higher when
             closets and storage spaces are full. Treat the result as a starting
@@ -236,6 +284,26 @@ export default function MovingBoxCalculator() {
         kitchen overflow, sentimental chaos, and the mysterious junk drawer
         dimension.
       </p>
+
+      <FAQ
+        items={[
+          {
+            question: "How many moving boxes do I need for a 2-bedroom home?",
+            answer:
+              "With 2 bedrooms, 2 bathrooms, one living room, a kitchen, and an average amount of belongings, this calculator estimates 49 boxes: 20 small, 19 medium, 7 large, and 3 wardrobe boxes. Heavy packing raises the same home to about 62 boxes.",
+          },
+          {
+            question: "How many boxes does a 1-bedroom apartment need?",
+            answer:
+              "A 1-bedroom, 1-bathroom home with one living room and a kitchen comes out at about 34 boxes with average packing: 14 small, 13 medium, 5 large, and 2 wardrobe boxes.",
+          },
+          {
+            question: "Why does the kitchen add so many boxes?",
+            answer:
+              "Dishes, glassware, and pantry goods are heavy and fragile, so the calculator adds extra small and medium boxes for the kitchen instead of packing it into a few large ones.",
+          },
+        ]}
+      />
 
       <RelatedTools currentHref="/moving-box-calculator" category="home" />
     </ToolPage>

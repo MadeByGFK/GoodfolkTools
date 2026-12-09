@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "JWT Decoder",
-  "Decode JWT headers and payloads locally in your browser for quick inspection."
+  "Decode JWT headers and payloads locally in your browser for quick inspection.",
+  "/jwt-decoder"
 );
 
 export default function ToolLayout({

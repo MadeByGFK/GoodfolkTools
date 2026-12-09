@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Camp Battery Estimator",
   description:
     "Estimate camping battery needs for phones, fans, lights, extra devices, and trip length.",
+  alternates: { canonical: "/camp-battery-estimator" },
 };
 
 export default function CampBatteryEstimatorLayout({

@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Invoice Total Calculator",
-  "Calculate invoice subtotal, discount, tax, fees, and final total for a small business invoice."
+  "Calculate invoice subtotal, discount, tax, fees, and final total for a small business invoice.",
+  "/invoice-total-calculator"
 );
 
 export default function ToolLayout({

@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "URL Encoder / Decoder",
-  "Encode and decode URLs, query strings, and text for safe use in web addresses."
+  "Encode and decode URLs, query strings, and text for safe use in web addresses.",
+  "/url-encoder-decoder"
 );
 
 export default function ToolLayout({

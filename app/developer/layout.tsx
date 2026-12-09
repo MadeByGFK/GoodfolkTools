@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "Developer Utilities",
   description:
     "Free developer tools for colors, JSON, encoding, timestamps, IDs, CSS, regex, and everyday coding tasks.",
+  alternates: { canonical: "/developer" },
 };
 
 export default function DeveloperUtilitiesLayout({

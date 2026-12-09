@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: "How Much Water Should You Drink Per Day?",
   description:
     "Learn what affects daily water needs and use a simple hydration estimate for weight, activity, weather, and caffeine or alcohol intake.",
+  alternates: { canonical: "/blog/how-much-water-should-you-drink" },
 };
 
 export default function WaterIntakeBlogLayout({

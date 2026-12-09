@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Campsite Signal Finder",
-  "Estimate campground signal strength for Verizon, AT&T, and T-Mobile before a Georgia camping trip or remote-work stay."
+  "Estimate campground signal strength for Verizon, AT&T, and T-Mobile before a Georgia camping trip or remote-work stay.",
+  "/campsite-signal-finder"
 );
 
 export default function ToolLayout({

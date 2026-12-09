@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Profit Margin Calculator",
-  "Calculate profit, profit margin, markup, and cost breakdown from revenue and expenses."
+  "Calculate profit, profit margin, markup, and cost breakdown from revenue and expenses.",
+  "/profit-margin-calculator"
 );
 
 export default function ToolLayout({

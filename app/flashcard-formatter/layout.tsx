@@ -3,7 +3,8 @@ import { createToolMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createToolMetadata(
   "Flashcard Formatter",
-  "Turn notes into simple question-and-answer flashcards for studying."
+  "Turn notes into simple question-and-answer flashcards for studying.",
+  "/flashcard-formatter"
 );
 
 export default function ToolLayout({
